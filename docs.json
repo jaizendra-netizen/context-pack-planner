@@ -1,0 +1,10 @@
+{
+  "name": "context-pack-planner",
+  "description": "Crystal CLI and library: packs documents into a token budget you set, highest priority first, and shows what was skipped and why.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

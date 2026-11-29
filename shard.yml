@@ -1,0 +1,10 @@
+name: context-pack-planner
+version: 1.0.0
+description: Pack documents into a token budget you set, highest priority first, and show what was included, what was skipped and why.
+license: MIT
+crystal: ">= 1.10.0"
+authors:
+  - OneGTMLab
+targets:
+  context-pack-planner:
+    main: src/cli.cr
